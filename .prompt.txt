@@ -1,0 +1,47 @@
+Actúa como un Desarrollador Web Senior y un Diseñador Instruccional experto en Tecnología. 
+
+Quiero que crees de forma íntegra un curso web interactivo de 60 horas basado en el temario "Competencias Digitales Esenciales y Productividad Actual" (actualizado a la realidad de 2026). El sitio web debe ser 100% estático, utilizando exclusivamente HTML5, CSS3 (con enfoque moderno/responsivo) y JavaScript nativo (Vanilla JS), ya que se alojará de forma gratuita en GitHub Pages.
+
+La estructura de archivos debe generarse y organizarse para ser guardada en la ruta local: `workspace/competencias_digitales_basicas`
+
+Por favor, ejecuta las siguientes fases y genera el código completo sin omitir contenido:
+
+---
+
+### FASE 1: ARQUITECTURA DE ARCHIVOS
+Crea la siguiente estructura  de directorios y archivos dentro de `workspace/competencias_digitales_basicas` respetando los directorios existentes:
+- `/index.html` (Página de inicio y presentación del curso)
+- `/css/styles.css` (Estilos globales: diseño limpio, tipografía legible, modo oscuro automático, adaptado a móviles y PC)
+- `/js/main.js` (Lógica de navegación, control de progreso guardado en LocalStorage y cuestionarios)
+- `/modulos/modulo1.html` (Módulo 1: Ecosistemas Digitales y Movilidad)
+- `/modulos/modulo2.html` (Módulo 2: Trabajo y Vida en la Nube)
+- `/modulos/modulo3.html` (Módulo 3: Comunicación y Trámites Digitales)
+- `/modulos/modulo4.html` (Módulo 4: Creación de Contenido con Apoyo de IA)
+- `/modulos/modulo5.html` (Módulo 5: Ciberseguridad Práctica y Privacidad)
+- `/modulos/modulo6.html` (Módulo 6: Autonomía Digital y Resolución de Problemas)
+
+---
+
+### FASE 2: DISEÑO VISUAL Y COMPORTAMIENTO (CSS y JS)
+1. Genera un archivo `css/styles.css` moderno (estilo minimalista, usando CSS Variables, Flexbox/Grid, y componentes de tarjetas para los temas). Debe incluir un menú lateral o superior de navegación que sea cómodo en pantallas táctiles de móviles.
+2. Genera un archivo `js/main.js` que implemente:
+   - Guardado automático del progreso (cuando el alumno complete un módulo, se marca con un check y se guarda en el LocalStorage del navegador).
+   - Un sistema interactivo de cuestionarios tipo test al final de cada módulo (3 preguntas por módulo) que valide las respuestas en tiempo real con alertas visuales amigables.
+
+---
+
+### FASE 3: DESARROLLO DEL CONTENIDO (HTML de los Módulos)
+Genera el código HTML completo para `index.html` y cada uno de los 6 módulos independientes dentro de `/modulos/`. El contenido de cada módulo debe ser denso, con explicaciones claras paso a paso para principiantes, evitando textos de relleno ("Lorem Ipsum"). Cada archivo de módulo debe estructurarse así:
+- Encabezado con título del módulo y tiempo estimado.
+- Contenido dividido en secciones lógicas utilizando etiquetas semánticas (`<section>`, `<article>`, `👁️ Nota`, `💡 Consejo Práctico`).
+- Un bloque final `<div class="quiz">` con un cuestionario interactivo de 3 preguntas de opción múltiple manejado por el script global.
+
+Contenidos específicos por archivo:
+- **modulo1.html**: Interacción PC-Móvil, gestión de Android/iOS/Windows, carpetas y descargas de PDFs en móviles. (Sin tecnicismos obsoletos de cables).
+- **modulo2.html**: Google Drive y OneDrive, trabajo colaborativo en tiempo real, compartir enlaces en lugar de adjuntos.
+- **modulo3.html**: Organización de Gmail/Outlook, WhatsApp Business/Slack, videoconferencias (Meet, Teams, Zoom) y trámites con Cl@ve/Certificado Digital.
+- **modulo4.html**: Uso básico de Canva, prompts esenciales para ChatGPT/Copilot como asistentes de redacción y corrección de estilo, derechos de autor.
+- **modulo5.html**: Verificación en dos pasos (2FA), detección de Phishing/Smishing, gestión de cookies y permisos de apps móviles, copias de seguridad en la nube.
+- **modulo6.html**: Cierre forzado de apps colgadas, limpieza de caché, optimización de espacio en discos SSD y móviles, estrategias eficaces para buscar soluciones a errores en buscadores o IA.
+
+Por favor, muestra los códigos completos bloque por bloque de manera estructurada para que pueda copiarlos directamente en mi entorno de trabajo.

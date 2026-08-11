@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Competencias Digitales Básicas — Curso Interactivo</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <nav class="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__brand">💻 Competencias Digitales</a>
+      <button class="navbar__toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="navbar__menu" id="nav-menu" role="menubar">
+        <li role="none"><a href="index.html" role="menuitem">Inicio</a></li>
+        <li role="none"><a href="modulos/modulo1.html" data-module="modulo1" role="menuitem">Módulo 1</a></li>
+        <li role="none"><a href="modulos/modulo2.html" data-module="modulo2" role="menuitem">Módulo 2</a></li>
+        <li role="none"><a href="modulos/modulo3.html" data-module="modulo3" role="menuitem">Módulo 3</a></li>
+        <li role="none"><a href="modulos/modulo4.html" data-module="modulo4" role="menuitem">Módulo 4</a></li>
+        <li role="none"><a href="modulos/modulo5.html" data-module="modulo5" role="menuitem">Módulo 5</a></li>
+        <li role="none"><a href="modulos/modulo6.html" data-module="modulo6" role="menuitem">Módulo 6</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="main" id="main-content">
+
+    <article class="card card--hero">
+      <h1>Competencias Digitales Esenciales y Productividad Actual</h1>
+      <p style="font-size:1.1rem; color: var(--text-secondary); margin-top:0.75rem;">
+        Curso interactivo de 60 horas (edición 2026). Aprende a tu ritmo las habilidades digitales fundamentales para la vida personal y profesional de hoy.
+      </p>
+      <div class="mt-1">
+        <span class="time-badge">⏱ 60 horas totales</span>
+        <span class="time-badge" style="margin-left:0.5rem;">📱 100% compatible con móviles</span>
+      </div>
+    </article>
+
+    <section class="progress-container">
+      <div class="progress-container__header">
+        <span>Tu progreso</span>
+        <span id="progress-text">0 / 6 módulos completados (0%)</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-bar__fill" id="progress-fill" style="width:0%;"></div>
+      </div>
+      <button class="btn btn--outline" id="reset-progress" style="font-size:0.8rem; padding:0.4rem 0.8rem;">Reiniciar progreso</button>
+    </section>
+
+    <section>
+      <h2>📚 Contenido del curso</h2>
+      <p style="color: var(--text-secondary);">Seis módulos progresivos. Completa cada uno superando su cuestionario final de 3 preguntas.</p>
+      <div class="module-grid" id="module-grid"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Competencias Digitales Básicas &copy; 2026 — Curso Open Source bajo licencia MIT</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

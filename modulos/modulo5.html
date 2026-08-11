@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo 5 — Ciberseguridad Práctica y Privacidad</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <nav class="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="navbar__inner">
+      <a href="../index.html" class="navbar__brand">💻 Competencias Digitales</a>
+      <button class="navbar__toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="navbar__menu" id="nav-menu" role="menubar">
+        <li role="none"><a href="../index.html" role="menuitem">Inicio</a></li>
+        <li role="none"><a href="modulo1.html" data-module="modulo1" role="menuitem">Módulo 1</a></li>
+        <li role="none"><a href="modulo2.html" data-module="modulo2" role="menuitem">Módulo 2</a></li>
+        <li role="none"><a href="modulo3.html" data-module="modulo3" role="menuitem">Módulo 3</a></li>
+        <li role="none"><a href="modulo4.html" data-module="modulo4" role="menuitem">Módulo 4</a></li>
+        <li role="none"><a href="modulo5.html" data-module="modulo5" role="menuitem">Módulo 5</a></li>
+        <li role="none"><a href="modulo6.html" data-module="modulo6" role="menuitem">Módulo 6</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="main" id="main-content">
+
+    <article>
+      <header class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+          <div>
+            <span class="module-card__badge module-card__badge--pending" id="module-badge">Pendiente</span>
+            <h1 style="margin-top:0.5rem;">Módulo 5: Ciberseguridad Práctica y Privacidad</h1>
+          </div>
+          <span class="time-badge">⏱ 10 horas estimadas</span>
+        </div>
+        <p style="color:var(--text-secondary); margin-top:0.75rem;">
+          Protege tus cuentas, tus datos y tus dispositivos con medidas prácticas que están al alcance de cualquier usuario. Aprende a detectar intentos de estafa, gestionar permisos de apps y hacer copias de seguridad fiables.
+        </p>
+      </header>
+
+      <section class="card">
+        <h2>1. Verificación en dos pasos (2FA): el candado que realmente funciona</h2>
+        <p>
+          La verificación en dos pasos —también llamada autenticación de dos factores o 2FA— es el método más efectivo para proteger tus cuentas online. Consiste en añadir una segunda comprobación, además de tu contraseña, para verificar que eres tú quien intenta acceder. Si alguien roba o adivina tu contraseña, no podrá entrar en tu cuenta sin ese segundo factor.
+        </p>
+
+        <h3>1.1 Tipos de segundo factor</h3>
+        <ol>
+          <li><strong>Código por SMS:</strong> Recibes un código numérico de 6 dígitos en tu teléfono móvil cada vez que inicias sesión desde un dispositivo nuevo. Es el método más sencillo pero también el menos seguro, porque un atacante podría interceptar el SMS mediante técnicas de SIM swapping (suplantación de tarjeta SIM).</li>
+          <li><strong>App de autenticación (Recomendado):</strong> Aplicaciones como Google Authenticator, Microsoft Authenticator o Authy generan códigos de un solo uso que caducan cada 30 segundos. No dependen de la red móvil, funcionan sin cobertura y son mucho más difíciles de interceptar.</li>
+          <li><strong>Llave física de seguridad:</strong> Dispositivos USB o NFC como YubiKey que conectas físicamente al ordenador. Es el método más seguro de todos y se recomienda para cuentas críticas (banca, email principal, administradores de sistemas).</li>
+          <li><strong>Notificación push:</strong> Al iniciar sesión, te aparece una notificación en tu móvil preguntando "¿Eres tú?". Toques "Sí" y ya estás dentro. Microsoft y Google ofrecen esta opción en sus apps.</li>
+        </ol>
+
+        <h3>1.2 Cómo activar el 2FA en tus cuentas principales</h3>
+        <ul>
+          <li><strong>Cuenta de Google:</strong> Ve a myaccount.google.com → Seguridad → Verificación en dos pasos → Activar. Te guiará el asistente paso a paso.</li>
+          <li><strong>Cuenta de Microsoft:</strong> Ve a account.microsoft.com/security → Opciones de seguridad avanzadas → Verificación en dos pasos → Activar.</li>
+          <li><strong>Instagram / Facebook:</strong> Configuración → Centro de cuentas → Contraseña y seguridad → Autenticación en dos pasos.</li>
+          <li><strong>WhatsApp:</strong> Ajustes → Cuenta → Verificación en dos pasos → Activar. Crea un PIN de 6 dígitos y proporciona un correo de recuperación.</li>
+        </ul>
+
+        <div class="note">
+          Cuando actives 2FA en cualquier servicio, te darán unos <strong>códigos de recuperación</strong>. Son 8 o 10 códigos de un solo uso para acceder a tu cuenta si pierdes el móvil. Guárdalos en un lugar seguro: imprímelos, apúntalos en una libreta o guárdalos en un gestor de contraseñas. No los guardes solo en el móvil, porque si pierdes el móvil, también pierdes los códigos.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Phishing y Smishing: aprende a detectar estafas</h2>
+        <p>
+          El <strong>phishing</strong> (por correo electrónico) y el <strong>smishing</strong> (por SMS) son los métodos de estafa digital más extendidos en 2026. Consisten en suplantar la identidad de una entidad de confianza —tu banco, correos, hacienda, una empresa de paquetería— para engañarte y conseguir que reveles contraseñas, datos bancarios o información personal.
+        </p>
+
+        <h3>2.1 Señales de alerta para detectar phishing</h3>
+        <ol>
+          <li><strong>Urgencia o amenaza:</strong> Frases como "Tu cuenta será bloqueada en 24 horas", "Han intentado acceder a tu cuenta", "Tienes una multa pendiente" o "Paquete retenido en aduanas, paga ahora o será devuelto". Los estafadores quieren que actúes sin pensar.</li>
+          <li><strong>Errores gramaticales y de diseño:</strong> Un banco real no enviará correos con faltas de ortografía, imágenes pixeladas o logotipos desalineados. Las entidades serias cuidan su comunicación al detalle.</li>
+          <li><strong>Dirección de correo sospechosa:</strong> Mira siempre el correo del remitente completo, no solo el nombre que se muestra. Si supuestamente es Correos pero el remitente es <em>correos.oficina@gmail.com</em> o <em>info@paqueteria-urgente.xyz</em>, es falso.</li>
+          <li><strong>Enlaces que no llevan donde dicen:</strong> Pasa el cursor del ratón por encima del enlace (en PC) o mantenlo pulsado (en móvil) para ver la URL real. Si aparece algo como <em>banco-seguro.estafas.net/login</em>, no es tu banco.</li>
+          <li><strong>Solicitud de información confidencial:</strong> Ningún banco, hacienda ni empresa seria te pedirá por email o SMS tu contraseña, tu número de tarjeta completo o el código de verificación de tu app de autenticación.</li>
+        </ol>
+
+        <h3>2.2 Qué hacer si recibes un mensaje sospechoso</h3>
+        <ol>
+          <li><strong>No hagas clic en ningún enlace ni descargues ningún archivo adjunto.</strong></li>
+          <li><strong>No respondas al mensaje.</strong></li>
+          <li>Accede a la web oficial de la entidad escribiendo la dirección tú mismo en el navegador, o abre su app oficial en el móvil. Comprueba allí si realmente tienes alguna notificación.</li>
+          <li><strong>Denuncia:</strong> Reenvía el SMS fraudulento al 017 (servicio gratuito del INCIBE en España) o marca el correo como phishing en Gmail/Outlook. También puedes reportarlo a la entidad suplantada.</li>
+          <li><strong>Borra el mensaje.</strong></li>
+        </ol>
+
+        <div class="tip">
+          La regla de oro: si recibes una comunicación urgente o alarmante, haz una pausa de 5 minutos antes de hacer nada. Los estafadores dependen de que actúes por impulso sin verificar. Esos 5 minutos de calma son tu mejor defensa.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>3. Gestión de cookies y permisos de aplicaciones móviles</h2>
+        <p>
+          Cada vez que entras en una página web y aceptas "todas las cookies" sin leer, estás cediendo información sobre tu navegación. Cada vez que instalas una app en el móvil y le concedes todos los permisos que pide sin cuestionarlos, estás abriendo la puerta a que esa app acceda a tu ubicación, tus fotos, tus contactos o tu micrófono sin necesidad real.
+        </p>
+
+        <h3>3.1 Cookies: qué son y cómo gestionarlas</h3>
+        <p>
+          Las cookies son pequeños archivos que los sitios web almacenan en tu navegador para recordar preferencias, mantener tu sesión iniciada o rastrear tu actividad con fines publicitarios. No todas son malas —sin cookies no podrías mantener la sesión iniciada en tu correo ni recordar lo que dejaste en el carrito de la compra—, pero las cookies de seguimiento y publicitarias sí comprometen tu privacidad.
+        </p>
+        <ul>
+          <li><strong>Cookies técnicas / necesarias:</strong> Imprescindibles para que la web funcione. No requieren tu consentimiento.</li>
+          <li><strong>Cookies de preferencias:</strong> Recuerdan tu idioma, región o personalizaciones. Generalmente inofensivas.</li>
+          <li><strong>Cookies de análisis / estadísticas:</strong> Recopilan datos anónimos sobre cómo usas la web (qué páginas visitas, cuánto tiempo pasas). Útiles para el dueño de la web, pero puedes rechazarlas.</li>
+          <li><strong>Cookies de marketing / publicidad:</strong> Te rastrean entre diferentes webs para mostrarte anuncios personalizados basados en tu historial de navegación. Son las que más conviene rechazar.</li>
+        </ul>
+        <div class="tip">
+          Cuando te aparezca un banner de cookies, busca y pulsa el botón de <strong>"Configurar"</strong> o <strong>"Rechazar todas"</strong> en lugar del botón grande de "Aceptar todas". Las webs están obligadas por ley a que rechazar sea igual de fácil que aceptar. Rechazar las cookies no impide que uses la web; simplemente no te rastrearán.
+        </div>
+
+        <h3>3.2 Permisos de apps móviles: un chequeo que deberías hacer hoy</h3>
+        <p>
+          Tanto en Android como en iOS, cada app debe solicitar permiso explícito para acceder a funciones sensibles de tu dispositivo. El problema es que muchas apps piden permisos que no necesitan: una linterna no necesita acceder a tus contactos, y un juego no necesita saber tu ubicación.
+        </p>
+        <p>
+          <strong>En Android:</strong> Ajustes → Aplicaciones → [elige una app] → Permisos. Revisa cada permiso y revoca los que no parezcan necesarios para la función de la app.
+        </p>
+        <p>
+          <strong>En iOS:</strong> Ajustes → Privacidad y seguridad. Aquí verás las categorías de permisos (Ubicación, Contactos, Fotos, Micrófono, Cámara, etc.). Toca en cada una para ver qué apps tienen acceso y revoca las que no necesites.
+        </p>
+        <div class="note">
+          Los permisos se pueden cambiar en cualquier momento, no solo al instalar la app. Si una app deja de funcionar correctamente tras revocar un permiso, puedes volver a concedérselo. No pasa nada por experimentar.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>4. Copias de seguridad en la nube: tu red de seguridad</h2>
+        <p>
+          Hacer copias de seguridad no es una tarea técnica reservada a expertos. Los sistemas modernos han simplificado tanto el proceso que solo necesitas activarlo una vez y olvidarte. El dolor de perder fotos, contactos o documentos importantes por no tener copia de seguridad es completamente evitable.
+        </p>
+
+        <h3>4.1 Copia de seguridad en Android</h3>
+        <ol>
+          <li>Ve a Ajustes → Google → Copia de seguridad (o Ajustes → Cuentas y copia de seguridad → Copiar datos, según la marca).</li>
+          <li>Activa <strong>Copiar en Google Drive</strong>. Esto guardará automáticamente: contactos, eventos de calendario, contraseñas WiFi, ajustes del dispositivo, historial de llamadas y datos de aplicaciones compatibles.</li>
+          <li>Tus fotos se respaldan por separado a través de <strong>Google Fotos</strong>. Abre la app, toca tu foto de perfil, ve a Ajustes → Copia de seguridad y actívala. Las fotos en calidad alta son ilimitadas con ciertas condiciones de la cuenta.</li>
+        </ol>
+
+        <h3>4.2 Copia de seguridad en iPhone/iPad</h3>
+        <ol>
+          <li>Ve a Ajustes → [Tu nombre] → iCloud → Copia de seguridad de iCloud.</li>
+          <li>Activa el interruptor. El dispositivo hará copias de seguridad automáticas diariamente cuando esté conectado al WiFi y cargando.</li>
+          <li>Las fotos se guardan en iCloud Photos (Ajustes → Fotos → Fotos de iCloud).</li>
+        </ol>
+
+        <h3>4.3 Copia de seguridad en Windows</h3>
+        <ol>
+          <li>Ve a Configuración → Cuentas → Copia de seguridad de Windows.</li>
+          <li>Activa la sincronización de carpetas con OneDrive: Escritorio, Documentos, Imágenes.</li>
+          <li>Para una copia completa del sistema, usa <strong>Historial de archivos</strong> (Panel de control → Historial de archivos) conectando un disco duro externo.</li>
+        </ol>
+
+        <div class="tip">
+          Sigue la regla 3-2-1: tres copias de tus datos importantes, en al menos dos tipos de soporte diferentes (nube + disco duro externo), y una de ellas fuera de tu ubicación física (la nube cuenta). Con esto, ninguna pérdida de datos debería preocuparte.
+        </div>
+      </section>
+
+    </article>
+
+    <div class="quiz" data-quiz-id="modulo5">
+      <h2>🧪 Cuestionario del Módulo 5</h2>
+      <p>Responde las 3 preguntas. Necesitas acertar todas para completar el módulo.</p>
+
+      <div class="quiz__question" data-question="1">
+        <p>1. ¿Cuál es el método de verificación en dos pasos más seguro de los siguientes?</p>
+        <div class="quiz__options">
+          <label><input type="radio" name="q1" value="a" data-correct="false"> Recibir un código por SMS en el móvil</label>
+          <label><input type="radio" name="q1" value="b" data-correct="true"> Usar una app de autenticación como Google Authenticator que genera códigos temporales</label>
+          <label><input type="radio" name="q1" value="c" data-correct="false"> Responder a una pregunta secreta como "nombre de tu primera mascota"</label>
+        </div>
+        <div class="quiz__feedback"></div>
+      </div>
+
+      <div class="quiz__question" data-question="2">
+        <p>2. ¿Cuál de estas señales es típica de un intento de phishing?</p>
+        <div class="quiz__options">
+          <label><input type="radio" name="q2" value="a" data-correct="false"> El correo contiene tu nombre real y datos correctos sobre ti</label>
+          <label><input type="radio" name="q2" value="b" data-correct="true"> El mensaje crea urgencia o amenaza (bloqueo de cuenta, multa pendiente) y te pide hacer clic en un enlace o dar información personal</label>
+          <label><input type="radio" name="q2" value="c" data-correct="false"> El correo proviene de una dirección oficial terminada en .es o .gob</label>
+        </div>
+        <div class="quiz__feedback"></div>
+      </div>
+
+      <div class="quiz__question" data-question="3">
+        <p>3. ¿Qué debes hacer con los códigos de recuperación que te dan al activar 2FA?</p>
+        <div class="quiz__options">
+          <label><input type="radio" name="q3" value="a" data-correct="false"> Anotarlos solo en una nota del móvil, ya que siempre lo llevas contigo</label>
+          <label><input type="radio" name="q3" value="b" data-correct="true"> Guardarlos en un lugar seguro y separado del móvil (papel impreso, libreta o gestor de contraseñas en otro dispositivo)</label>
+          <label><input type="radio" name="q3" value="c" data-correct="false"> No son importantes: siempre puedes generar otros nuevos si los pierdes</label>
+        </div>
+        <div class="quiz__feedback"></div>
+      </div>
+
+      <button class="quiz__submit">✅ Comprobar respuestas</button>
+      <div class="quiz__result"></div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <p>Competencias Digitales Básicas &copy; 2026 — Módulo 5 de 6</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

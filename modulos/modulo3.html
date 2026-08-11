@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo 3 — Comunicación y Trámites Digitales</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <nav class="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="navbar__inner">
+      <a href="../index.html" class="navbar__brand">💻 Competencias Digitales</a>
+      <button class="navbar__toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="navbar__menu" id="nav-menu" role="menubar">
+        <li role="none"><a href="../index.html" role="menuitem">Inicio</a></li>
+        <li role="none"><a href="modulo1.html" data-module="modulo1" role="menuitem">Módulo 1</a></li>
+        <li role="none"><a href="modulo2.html" data-module="modulo2" role="menuitem">Módulo 2</a></li>
+        <li role="none"><a href="modulo3.html" data-module="modulo3" role="menuitem">Módulo 3</a></li>
+        <li role="none"><a href="modulo4.html" data-module="modulo4" role="menuitem">Módulo 4</a></li>
+        <li role="none"><a href="modulo5.html" data-module="modulo5" role="menuitem">Módulo 5</a></li>
+        <li role="none"><a href="modulo6.html" data-module="modulo6" role="menuitem">Módulo 6</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="main" id="main-content">
+
+    <article>
+      <header class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+          <div>
+            <span class="module-card__badge module-card__badge--pending" id="module-badge">Pendiente</span>
+            <h1 style="margin-top:0.5rem;">Módulo 3: Comunicación y Trámites Digitales</h1>
+          </div>
+          <span class="time-badge">⏱ 10 horas estimadas</span>
+        </div>
+        <p style="color:var(--text-secondary); margin-top:0.75rem;">
+          Domina las herramientas de comunicación digital esenciales: organiza tu correo electrónico como un profesional, maneja la mensajería empresarial y las videoconferencias, y aprende a realizar trámites oficiales con Cl@ve y Certificado Digital.
+        </p>
+      </header>
+
+      <section class="card">
+        <h2>1. Gestión eficiente del correo electrónico (Gmail y Outlook)</h2>
+        <p>
+          El correo electrónico sigue siendo el canal oficial de comunicación en el ámbito laboral, académico y administrativo. Sin embargo, muchas personas acumulan miles de correos sin leer, mezclan notificaciones importantes con spam y pierden oportunidades por no tener una bandeja de entrada organizada. Vamos a solucionarlo.
+        </p>
+
+        <h3>1.1 Gmail: productividad con etiquetas y filtros</h3>
+        <p>
+          Gmail no usa carpetas tradicionales, sino <strong>etiquetas</strong>. Un mismo correo puede tener varias etiquetas a la vez (por ejemplo, "Trabajo" y "Urgente"), lo cual es más flexible que el sistema de carpetas. Las etiquetas se crean en el panel izquierdo, en la sección <em>Etiquetas</em>.
+        </p>
+        <ol>
+          <li><strong>Crear etiquetas:</strong> En el panel izquierdo de Gmail, baja hasta encontrar <em>Crear etiqueta nueva</em>. Ponle un nombre como "Facturas", "Clientes", "Formación", etc.</li>
+          <li><strong>Crear filtros automáticos:</strong> Haz clic en el icono de ajustes (engranaje ⚙) → <em>Ver todos los ajustes</em> → pestaña <em>Filtros y direcciones bloqueadas</em> → <em>Crear filtro nuevo</em>. Puedes filtrar por remitente, asunto, palabras clave o tamaño. Después, elige qué hacer: aplicar una etiqueta, archivar directamente, marcar como leído, reenviar, etc.</li>
+          <li><strong>Archivar, no borrar:</strong> Archivar un correo lo quita de la bandeja de entrada pero lo conserva en "Todos los correos". Borrar lo elimina definitivamente tras 30 días. En caso de duda, archiva.</li>
+          <li><strong>Búsqueda avanzada:</strong> La barra de búsqueda de Gmail es potentísima. Escribe <code>from:cliente@ejemplo.com</code> para buscar correos de un remitente, <code>has:attachment</code> para correos con archivos adjuntos o <code>older_than:1y</code> para correos de hace más de un año.</li>
+        </ol>
+
+        <h3>1.2 Microsoft Outlook: reglas y carpetas</h3>
+        <p>
+          Outlook (tanto la app de escritorio como Outlook.com en el navegador) sí utiliza carpetas tradicionales. Puedes crear carpetas anidadas y mover los correos manualmente arrastrándolos, o automatizarlo con reglas:
+        </p>
+        <ol>
+          <li>Haz clic derecho sobre un correo y selecciona <em>Crear regla</em>.</li>
+          <li>Define las condiciones: si el remitente es X, o si el asunto contiene Y, o si el correo incluye un adjunto.</li>
+          <li>Define la acción: mover a la carpeta Z, marcar como leído, reenviar, etc.</li>
+          <li>Las reglas se ejecutan automáticamente en todos tus dispositivos porque se almacenan en el servidor.</li>
+        </ol>
+        <div class="tip">
+          Dedica una sesión inicial de 30 minutos a configurar etiquetas/reglas. El tiempo que inviertas ahora te ahorrará cientos de horas a lo largo del año. Un buzón organizado reduce el estrés y mejora tu capacidad de respuesta.
+        </div>
+
+        <h3>1.3 Bandeja cero (Inbox Zero)</h3>
+        <p>
+          La filosofía de "Bandeja Cero" no significa tener cero correos siempre, sino procesar cada correo para tomar una decisión inmediata. Al abrir un correo, elige una de estas cuatro acciones en menos de 30 segundos:
+        </p>
+        <ol>
+          <li><strong>Responder</strong> ahora mismo si se tarda menos de 2 minutos.</li>
+          <li><strong>Archivar</strong> si es informativo y no requiere acción por tu parte.</li>
+          <li><strong>Delegar</strong> reenviándolo a la persona adecuada.</li>
+          <li><strong>Posponer</strong> si requiere más tiempo: márcate una tarea y archiva el correo.</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>2. Mensajería empresarial: WhatsApp Business y Slack</h2>
+        <p>
+          En el entorno laboral actual, la mensajería instantánea ha sustituido en gran medida a las llamadas telefónicas y a las cadenas interminables de correos electrónicos. Dos herramientas destacan por su adopción masiva: WhatsApp Business para pequeñas empresas y autónomos, y Slack para equipos en organizaciones medianas y grandes.
+        </p>
+
+        <h3>2.1 WhatsApp Business: más allá del chat personal</h3>
+        <p>
+          WhatsApp Business es una versión de WhatsApp pensada para negocios. Puedes tener instalada la app normal y la Business en el mismo móvil con números diferentes. Sus funcionalidades clave incluyen:
+        </p>
+        <ul>
+          <li><strong>Perfil de empresa:</strong> Incluye horario, dirección, web, descripción de servicios y correo electrónico de contacto.</li>
+          <li><strong>Etiquetas para contactos:</strong> Puedes etiquetar conversaciones como "Nuevo cliente", "Pendiente de pago", "Finalizado", etc., para hacer seguimiento.</li>
+          <li><strong>Mensajes de ausencia y saludos automáticos:</strong> Configura respuestas automáticas para fuera del horario laboral o para dar la bienvenida a nuevos contactos.</li>
+          <li><strong>Catálogo de productos:</strong> Muestra tus productos o servicios con fotos, precios y descripciones sin necesidad de una página web.</li>
+        </ul>
+
+        <h3>2.2 Slack: comunicación estructurada en equipos</h3>
+        <p>
+          Slack organiza las conversaciones en <strong>canales</strong> temáticos (por ejemplo, #ventas, #diseño, #general, #random), en lugar de grupos de WhatsApp donde todo se mezcla. Otras ventajas clave:
+        </p>
+        <ul>
+          <li><strong>Hilos de conversación:</strong> Puedes responder a un mensaje concreto dentro de un hilo, sin interrumpir el flujo principal del canal.</li>
+          <li><strong>Integraciones:</strong> Slack se conecta con Google Drive, Calendar, Trello, GitHub y cientos de aplicaciones más para centralizar notificaciones.</li>
+          <li><strong>Búsqueda potente:</strong> Puedes buscar cualquier mensaje, archivo o enlace que se haya compartido en tu espacio de trabajo desde que entraste en la empresa.</li>
+          <li><strong>Mensajes programados:</strong> Escribe un mensaje ahora y prográmalo para que se envíe mañana a las 9:00, respetando los horarios de los compañeros.</li>
+        </ul>
+        <div class="note">
+          La clave de una buena comunicación digital no es la herramienta, sino la etiqueta: respeta los horarios de descanso, sé conciso, usa los canales adecuados para cada tema y no esperes respuestas inmediatas fuera del horario laboral acordado.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>3. Videoconferencias efectivas: Meet, Teams y Zoom</h2>
+        <p>
+          Las videollamadas se han convertido en el estándar para reuniones de trabajo, entrevistas, clases online y gestiones administrativas. Conocer las buenas prácticas marca la diferencia entre una reunión productiva y una pérdida de tiempo.
+        </p>
+
+        <h3>3.1 Preparación antes de la videollamada</h3>
+        <ol>
+          <li><strong>Prueba tu equipo:</strong> Verifica que la cámara y el micrófono funcionan. En Windows, puedes hacerlo desde Configuración → Sistema → Sonido / Bluetooth y dispositivos → Cámaras. En el móvil, al abrir la app de cámara compruebas que funciona.</li>
+          <li><strong>Iluminación:</strong> Siéntate de cara a una ventana o una fuente de luz. Evita tener una ventana o lámpara brillante detrás de ti, porque tu cara quedará en sombra.</li>
+          <li><strong>Fondo y ruido:</strong> Busca un lugar tranquilo. Si tu entorno es ruidoso o desordenado, usa la función de <em>desenfoque de fondo</em> o <em>fondo virtual</em> que ofrecen las tres plataformas.</li>
+          <li><strong>Conexión:</strong> Siempre que puedas, usa WiFi en lugar de datos móviles para videollamadas largas, ya que consumen muchos datos. Si tu WiFi va lento, prueba a sentarte más cerca del router.</li>
+        </ol>
+
+        <h3>3.2 Google Meet</h3>
+        <p>
+          Google Meet está integrado en Gmail y Google Calendar. Para crear una reunión, ve a <strong>meet.google.com</strong> o haz clic en "Nueva reunión" desde Gmail. No necesitas instalar nada en el PC (funciona en el navegador). En móviles, instala la app Google Meet. Para compartir pantalla, haz clic en el botón <em>Presentar ahora</em> (icono de pantalla con flecha).
+        </p>
+
+        <h3>3.3 Microsoft Teams</h3>
+        <p>
+          Teams es la apuesta de Microsoft para entornos corporativos. Integra chat, videollamadas, calendario compartido y edición colaborativa de documentos Office en un solo espacio. Para una reunión rápida, puedes crear un enlace desde el chat sin necesidad de programarla con antelación.
+        </p>
+
+        <h3>3.4 Zoom</h3>
+        <p>
+          Zoom se popularizó durante la pandemia y sigue siendo una opción sólida, especialmente útil para seminarios web con muchos asistentes. La versión gratuita limita las reuniones a 40 minutos si hay 3 o más participantes, tras lo cual puedes volver a conectarte con el mismo enlace.
+        </p>
+
+        <div class="tip">
+          Si tus videollamadas se cortan o se ven pixeladas, desactiva temporalmente la cámara y mantén solo el audio. El vídeo consume mucho más ancho de banda. Esto es especialmente útil si estás usando datos móviles o una conexión lenta.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>4. Trámites digitales con Cl@ve y Certificado Digital</h2>
+        <p>
+          En España, la Administración Pública ofrece dos sistemas principales para identificarte digitalmente y realizar trámites sin desplazarte físicamente a una oficina: el sistema <strong>Cl@ve</strong> y el <strong>Certificado Digital</strong>. Ambos te permiten acceder a la Sede Electrónica de organismos como Hacienda, Seguridad Social, SEPE, DGT y ayuntamientos.
+        </p>
+
+        <h3>4.1 Sistema Cl@ve</h3>
+        <p>
+          Cl@ve es un sistema de identificación electrónica que no requiere instalar nada. Tiene dos modalidades:
+        </p>
+        <ul>
+          <li><strong>Cl@ve PIN:</strong> Recibes un código de un solo uso por SMS en tu móvil. Es ideal para trámites esporádicos. Para registrarte, necesitas acudir una sola vez a una oficina de registro o hacerlo mediante videollamada si tu DNI electrónico lo permite.</li>
+          <li><strong>Cl@ve Permanente:</strong> Un usuario y contraseña fijos que puedes usar siempre sin necesidad de recibir SMS. Se activa desde la app Cl@ve o la web oficial tras el registro inicial.</li>
+        </ul>
+
+        <h3>4.2 Certificado Digital</h3>
+        <p>
+          El Certificado Digital es un archivo que se instala en tu navegador o en tu móvil y que acredita tu identidad de forma inequívoca. Los más comunes son:
+        </p>
+        <ul>
+          <li><strong>FNMT (Fábrica Nacional de Moneda y Timbre):</strong> Es el certificado de persona física más extendido. Se solicita online (www.fnmt.es), se acredita la identidad presencialmente en una oficina, y luego se descarga e instala en el ordenador.</li>
+          <li><strong>DNI electrónico:</strong> El DNI español tiene un chip que puede usarse como certificado digital. Necesitas un lector de DNI conectado al PC o usar la app "DNIe" en el móvil con NFC.</li>
+        </ul>
+        <div class="note">
+          El Certificado Digital caduca (normalmente a los 4 años). Debes renovarlo antes de que expire para no quedarte sin acceso. La FNMT envía avisos por correo electrónico cuando se acerca la fecha de caducidad. Guárdalo en un lugar seguro y nunca compartas tu certificado ni su contraseña con nadie.
+        </div>
+
+        <h3>4.3 Trámites comunes que puedes hacer online</h3>
+        <ul>
+          <li>Consultar y presentar la declaración de la renta (Agencia Tributaria).</li>
+          <li>Solicitar cita previa en el médico y consultar tu historial clínico (servicios de salud autonómicos).</li>
+          <li>Renovar la demanda de empleo (SEPE).</li>
+          <li>Consultar puntos del carnet de conducir y pagar multas (DGT).</li>
+          <li>Solicitar el certificado de empadronamiento (ayuntamiento).</li>
+          <li>Consultar tu vida laboral (Seguridad Social).</li>
+        </ul>
+      </section>
+
+    </article>
+
+    <div class="quiz" data-quiz-id="modulo3">
+      <h2>🧪 Cuestionario del Módulo 3</h2>
+      <p>Responde las 3 preguntas. Necesitas acertar todas para completar el módulo.</p>
+
+      <div class="quiz__question" data-question="1">
+        <p>1. En Gmail, ¿cuál es la diferencia entre archivar y borrar un correo?</p>
+        <div class="quiz__options">
+          <label><input type="radio" name="q1" value="a" data-correct="false"> No hay diferencia: ambas acciones eliminan el correo para siempre</label>
+          <label><input type="radio" name="q1" value="b" data-correct="true"> Archivar lo quita de la bandeja de entrada pero lo conserva; borrar lo elimina definitivamente tras 30 días</label>
+          <label><input type="radio" name="q1" value="c" data-correct="false"> Archivar lo guarda en una carpeta especial y borrar lo envía a la papelera</label>
+        </div>
+        <div class="quiz__feedback"></div>
+      </div>
+
+      <div class="quiz__question" data-question="2">
+        <p>2. ¿Qué sistema de identificación digital NO requiere instalar nada en tu ordenador o móvil (más allá de recibir un SMS)?</p>
+        <div class="quiz__options">
+          <label><input type="radio" name="q2" value="a" data-correct="false"> Certificado Digital de la FNMT</label>
+          <label><input type="radio" name="q2" value="b" data-correct="true"> Sistema Cl@ve PIN</label>
+          <label><input type="radio" name="q2" value="c" data-correct="false"> DNI electrónico</label>
+        </div>
+        <div class="quiz__feedback"></div>
+      </div>
+
+      <div class="quiz__question" data-question="3">
+        <p>3. ¿Cuál es la principal ventaja de usar canales en Slack frente a grupos de WhatsApp en un entorno laboral?</p>
+        <div class="quiz__options">
+          <label><input type="radio" name="q3" value="a" data-correct="false"> Que Slack es gratuito y WhatsApp Business no</label>
+          <label><input type="radio" name="q3" value="b" data-correct="false"> Que Slack permite enviar archivos más grandes</label>
+          <label><input type="radio" name="q3" value="c" data-correct="true"> Que las conversaciones se organizan por temas en canales separados con hilos de respuesta, evitando la mezcla caótica de mensajes</label>
+        </div>
+        <div class="quiz__feedback"></div>
+      </div>
+
+      <button class="quiz__submit">✅ Comprobar respuestas</button>
+      <div class="quiz__result"></div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <p>Competencias Digitales Básicas &copy; 2026 — Módulo 3 de 6</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo 6 — Autonomía Digital y Resolución de Problemas</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <nav class="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="navbar__inner">
+      <a href="../index.html" class="navbar__brand">💻 Competencias Digitales</a>
+      <button class="navbar__toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="navbar__menu" id="nav-menu" role="menubar">
+        <li role="none"><a href="../index.html" role="menuitem">Inicio</a></li>
+        <li role="none"><a href="modulo1.html" data-module="modulo1" role="menuitem">Módulo 1</a></li>
+        <li role="none"><a href="modulo2.html" data-module="modulo2" role="menuitem">Módulo 2</a></li>
+        <li role="none"><a href="modulo3.html" data-module="modulo3" role="menuitem">Módulo 3</a></li>
+        <li role="none"><a href="modulo4.html" data-module="modulo4" role="menuitem">Módulo 4</a></li>
+        <li role="none"><a href="modulo5.html" data-module="modulo5" role="menuitem">Módulo 5</a></li>
+        <li role="none"><a href="modulo6.html" data-module="modulo6" role="menuitem">Módulo 6</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="main" id="main-content">
+
+    <article>
+      <header class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+          <div>
+            <span class="module-card__badge module-card__badge--pending" id="module-badge">Pendiente</span>
+            <h1 style="margin-top:0.5rem;">Módulo 6: Autonomía Digital y Resolución de Problemas</h1>
+          </div>
+          <span class="time-badge">⏱ 10 horas estimadas</span>
+        </div>
+        <p style="color:var(--text-secondary); margin-top:0.75rem;">
+          El objetivo final: que no dependas de nadie para resolver los problemas cotidianos con tus dispositivos. Aprende a diagnosticar y solucionar bloqueos, liberar espacio y buscar información útil en internet de forma eficaz.
+        </p>
+      </header>
+
+      <section class="card">
+        <h2>1. Resolución de bloqueos: qué hacer cuando una app se cuelga</h2>
+        <p>
+          Todos los dispositivos, por modernos que sean, se cuelgan de vez en cuando. Una app deja de responder, la pantalla se queda congelada o todo va extremadamente lento. La diferencia entre una persona con autonomía digital y una que no la tiene es que la primera sabe cómo actuar sin llamar a nadie.
+        </p>
+
+        <h3>1.1 En Windows: el Administrador de tareas es tu mejor amigo</h3>
+        <p>
+          El <strong>Administrador de tareas</strong> es una herramienta integrada en Windows que te permite cerrar aplicaciones que no responden, ver qué está consumiendo los recursos de tu ordenador y reiniciar procesos bloqueados. Se abre de tres formas:
+        </p>
+        <ol>
+          <li><strong>Ctrl + Shift + Esc</strong> (la más rápida: se abre directamente).</li>
+          <li><strong>Ctrl + Alt + Supr</strong> → Seleccionar "Administrador de tareas".</li>
+          <li>Haz clic derecho en la barra de tareas y selecciona "Administrador de tareas".</li>
+        </ol>
+        <p>Una vez abierto:</p>
+        <ul>
+          <li>En la pestaña <strong>Procesos</strong>, verás todas las aplicaciones y procesos en ejecución. Si una app dice "No responde" (en gris), selecciónala y pulsa <strong>Finalizar tarea</strong> (abajo a la derecha).</li>
+          <li>En la pestaña <strong>Rendimiento</strong> puedes ver el uso de CPU (procesador), Memoria (RAM) y Disco. Si alguno está al 100% constante, ahí tienes la causa de la lentitud.</li>
+          <li>En la pestaña <strong>Inicio</strong> puedes desactivar aplicaciones que se inician automáticamente al encender el PC. Cuantas menos apps se inicien solas, más rápido arrancará el sistema.</li>
+        </ul>
+        <div class="tip">
+          Si no puedes abrir el Administrador de tareas porque todo está congelado, mantén pulsado el botón de encendido del ordenador durante 10 segundos para forzar el apagado. Esto no daña el hardware. Es el equivalente a desenchufar y volver a enchufar, y soluciona el 90% de los bloqueos graves.
+        </div>
+
+        <h3>1.2 En Android: forzar cierre de aplicaciones</h3>
+        <p>
+          En Android, las apps pueden cerrarse de dos maneras, con diferente nivel de contundencia:
+        </p>
+        <ol>
+          <li><strong>Cierre normal:</strong> Desliza hacia arriba desde la parte inferior de la pantalla (o toca el botón de aplicaciones recientes ≡) y desliza la app hacia arriba o hacia un lado para cerrarla.</li>
+          <li><strong>Forzar cierre (cuando no responde):</strong> Ve a Ajustes → Aplicaciones → [Selecciona la app problemática] → <strong>Forzar detención</strong>. Esto cierra la app de forma contundente y la reinicia desde cero la próxima vez que la abras. No afecta a tus datos guardados dentro de la app.</li>
+        </ol>
+
+        <h3>1.3 En iOS: forzar cierre de aplicaciones</h3>
+        <ol>
+          <li>En iPhone con Face ID: desliza hacia arriba desde la parte inferior de la pantalla y mantén el dedo en el centro hasta que aparezca el selector de aplicaciones (App Switcher).</li>
+          <li>En iPhone con botón de inicio: presiona dos veces el botón de inicio.</li>
+          <li>Desliza hacia arriba la aplicación que quieres cerrar.</li>
+        </ol>
+        <div class="note">
+          Forzar el cierre de una app no es una solución permanente. Si una app se cuelga repetidamente, asegúrate de tenerla actualizada (App Store → tu perfil → Actualizar) o reinstálala. Si el problema persiste, es probable que haya un fallo con esa versión en concreto y deberías buscar en internet si otras personas reportan lo mismo.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Limpieza de caché y optimización de espacio</h2>
+        <p>
+          Con el tiempo, los dispositivos acumulan archivos temporales y datos que ralentizan su funcionamiento y ocupan espacio valioso. La buena noticia es que limpiar la "caché" (archivos temporales) no borra tus fotos ni tus documentos.
+        </p>
+
+        <h3>2.1 ¿Qué es la caché y por qué limpiarla?</h3>
+        <p>
+          La caché es un almacén temporal donde las aplicaciones guardan datos para cargar más rápido la próxima vez. Por ejemplo, cuando entras en Instagram, la app descarga las imágenes que ves y las guarda en la caché. La próxima vez que abras Instagram, carga esas imágenes desde la caché en lugar de descargarlas de nuevo, ahorrando datos y tiempo. El problema es que la caché puede acumular gigabytes de datos obsoletos que ya no necesitas.
+        </p>
+
+        <h3>2.2 Limpiar caché en Android</h3>
+        <ol>
+          <li>Ve a Ajustes → Aplicaciones → [Selecciona la app].</li>
+          <li>Toca en <strong>Almacenamiento y caché</strong>.</li>
+          <li>Toca <strong>Limpiar caché</strong>. Esto solo borra los archivos temporales; no borra tus datos de la app (no perderás conversaciones de WhatsApp, fotos de Instagram ni ajustes).</li>
+          <li>Para una limpieza más profunda de una app concreta, puedes tocar <strong>Limpiar almacenamiento</strong> (o Borrar datos), pero ten cuidado: esto sí borrará tus ajustes, cuentas configuradas y datos guardados localmente por la app.</li>
+        </ol>
+        <div class="tip">
+          Una limpieza general de caché cada 2 o 3 meses mantiene tu móvil rápido sin que pierdas ningún dato importante. Hazlo especialmente con apps que usas mucho como navegadores (Chrome), redes sociales (Instagram, TikTok) y apps de mapas (Google Maps, Waze).
+        </div>
+
+        <h3>2.3 Limpiar espacio en Windows 11</h3>
+        <ol>
+          <li>Ve a Configuración → Sistema → Almacenamiento.</li>
+          <li>Activa <strong>Sensor de almacenamiento</strong> para que Windows limpie archivos temporales automáticamente.</li>
+          <li>Haz clic en <strong>Archivos temporales</strong> y selecciona lo que quieres eliminar. Los más recomendables: "Archivos temporales de Internet", "Archivos de optimización de entrega", "Miniaturas" y "Archivos de la Papelera de reciclaje".</li>
+          <li>Para un análisis más detallado, haz clic en <strong>Mostrar más categorias</strong> y revisa qué tipo de archivos consumen más espacio. Típicamente, "Aplicaciones instaladas", "Documentos" y "Archivos temporales" encabezan la lista.</li>
+          <li>La herramienta <strong>Liberador de espacio en disco</strong> (Disk Cleanup) clásica sigue existiendo: búscala en el menú Inicio, selecciona tu disco duro y te sugerirá archivos para eliminar.</li>
+        </ol>
+
+        <h3>2.4 Desinstalar aplicaciones que no usas</h3>
+        <p>
+          Tanto en Windows como en Android e iOS, acumulamos aplicaciones que instalamos una vez y nunca volvimos a abrir. Cada app ocupa espacio de almacenamiento, y muchas siguen ejecutándose en segundo plano consumiendo batería y recursos. Dedica 10 minutos cada trimestre a revisar la lista de aplicaciones y desinstalar las que no hayas usado en los últimos 3 meses.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>3. Cómo buscar soluciones de forma eficaz en internet</h2>
+        <p>
+          Esta es probablemente la habilidad más valiosa de todo el curso. Saber buscar la solución a un problema técnico en internet es lo que separa a los usuarios autónomos de los dependientes. Por suerte, con las herramientas de 2026 es más fácil que nunca.
+        </p>
+
+        <h3>3.1 Estrategia de búsqueda avanzada en Google</h3>
+        <ol>
+          <li><strong>Sé específico y literal:</strong> No busques "el móvil no funciona". Busca exactamente lo que ves: "WhatsApp no envía mensajes Android 15", "pantalla azul Windows 11 código 0x0000001A", "Excel no responde al hacer clic en guardar como". Cuanto más específicos sean los términos de búsqueda, mejores resultados obtendrás.</li>
+          <li><strong>Usa comillas para frases exactas:</strong> Si el mensaje de error dice literalmente "Se ha producido un error inesperado", busca <code>"Se ha producido un error inesperado"</code> entre comillas. Así obligas a Google a buscar esa frase exacta.</li>
+          <li><strong>Incluye la versión y el contexto:</strong> Añade el año, la versión del sistema o el modelo de dispositivo: "problema con cámara iPhone 16 iOS 20 2026", "error de conectividad Windows 11 24H2".</li>
+          <li><strong>Usa el filtro de tiempo:</strong> Después de buscar, haz clic en "Herramientas" (debajo de la barra de búsqueda) y filtra por "Último año" o "Último mes". Un tutorial de 2012 probablemente ya no sirva.</li>
+          <li><strong>Aprende a leer foros:</strong> Sitios como Stack Overflow, GitHub Issues, Reddit y los foros oficiales de Microsoft/Google/Apple contienen respuestas de usuarios reales a problemas reales. Fíjate en las respuestas con más votos positivos (👍) o marcadas como "Solución".</li>
+        </ol>
+
+        <h3>3.2 Usar la IA como primer filtro de diagnóstico</h3>
+        <p>
+          Ante un problema, puedes hacer esta pregunta a ChatGPT, Copilot o Gemini antes de lanzarte a buscar manualmente:
+        </p>
+        <blockquote style="background:var(--bg); padding:1rem; border-radius: var(--radius-sm); margin:0.5rem 0; border-left:3px solid var(--accent);">
+          <em>"Mi ordenador con Windows 11 muestra una pantalla azul con el código XXXX cuando intento abrir el programa Y. ¿Cuáles son las causas más probables de este error y qué pasos puedo seguir para solucionarlo, ordenados del más sencillo al más complejo?"</em>
+        </blockquote>
+        <p>
+          La IA te dará un punto de partida excelente con pasos concretos y explicaciones en lenguaje sencillo. A partir de ahí, si necesitas más detalle, ya sabes buscar en Google con palabras clave más precisas.
+        </p>
+        <div class="note">
+          Un error común es asumir que el problema es único y que nadie más lo ha tenido. La realidad es que, con miles de millones de dispositivos en el mundo, prácticamente cualquier error técnico que te encuentres ya le ha pasado a alguien antes y está documentado en internet.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>4. Mantenimiento preventivo: evita los problemas antes de que ocurran</h2>
+        <p>
+          La mejor incidencia es la que no llega a ocurrir. Con unos hábitos sencillos de mantenimiento preventivo, puedes evitar gran parte de los problemas que sufren los dispositivos digitales:
+        </p>
+        <ul>
+          <li><strong>Mantén el sistema operativo actualizado:</strong> Las actualizaciones no solo traen novedades, sino que corrigen fallos de seguridad y errores de funcionamiento. Instálalas en cuanto puedas. En Windows: Configuración → Windows Update. En Android: Ajustes → Actualización de software. En iOS: Ajustes → General → Actualización de software.</li>
+          <li><strong>Reinicia tus dispositivos periódicamente:</strong> Apagar y encender el dispositivo una vez a la semana elimina procesos residuales, libera memoria y previene fallos acumulativos. Es el consejo más simple y más efectivo.</li>
+          <li><strong>No llenes el disco al 100%:</strong> Deja siempre al menos un 15-20% de espacio libre en el disco duro o SSD de tu PC, y en la memoria de tu móvil. Un almacenamiento al límite ralentiza drásticamente cualquier dispositivo.</li>
+          <li><strong>Usa un antivirus actualizado:</strong> En Windows, el antivirus integrado (Windows Defender) es suficiente para la mayoría de usuarios. Asegúrate de que esté activo (Configuración → Privacidad y seguridad → Seguridad de Windows).</li>
+          <li><strong>Desconfía de apps que prometen milagros:</strong> "Acelerador de móvil", "limpiador de virus gratis", "optimizador de batería". La mayoría de estas apps hacen lo contrario de lo que prometen: muestran publicidad, consumen batería y venden tus datos. Los sistemas operativos modernos ya incluyen herramientas de optimización integradas y no necesitan apps externas para "limpiar" o "acelerar" nada.</li>
+        </ul>
+        <div class="tip">
+          Acostúmbrate a reiniciar tus dispositivos antes de pedir ayuda. Es el equivalente digital de "¿has probado a apagarlo y encenderlo?". Resuelve una cantidad sorprendente de problemas y te ahorrará tiempo y frustración.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>5. Mentalidad para la autonomía digital</h2>
+        <p>
+          La tecnología cambia constantemente. Lo que aprendiste hoy puede quedar obsoleto en dos años. Por eso, el objetivo de este módulo (y de todo el curso) no es que memorices cada paso, sino que desarrolles una mentalidad de resolución autónoma:
+        </p>
+        <ol>
+          <li><strong>No tengas miedo a tocar:</strong> Explorar los menús de configuración de tu móvil o PC no va a romper nada. Las opciones peligrosas siempre piden confirmación o están protegidas.</li>
+          <li><strong>Si no sabes algo, búscalo:</strong> No asumas que necesitas un técnico. Prueba primero a buscar en internet la respuesta.</li>
+          <li><strong>Aprende de cada error:</strong> Cada vez que resuelves un problema técnico, anota mentalmente cómo lo hiciste. Con el tiempo acumularás una "biblioteca" de soluciones que te harán cada vez más rápido y eficaz.</li>
+          <li><strong>Ayuda a otros:</strong> La mejor forma de consolidar lo aprendido es explicárselo a alguien. Cuando ayudes a un familiar o amigo con un problema digital, ambos ganáis.</li>
+        </ol>
+      </section>
+
+    </article>
+
+    <div class="quiz" data-quiz-id="modulo6">
+      <h2>🧪 Cuestionario del Módulo 6</h2>
+      <p>Responde las 3 preguntas. Necesitas acertar todas para completar el módulo.</p>
+
+      <div class="quiz__question" data-question="1">
+        <p>1. ¿Cuál es la forma más rápida de abrir el Administrador de tareas en Windows?</p>
+        <div class="quiz__options">
+          <label><input type="radio" name="q1" value="a" data-correct="false"> Ir al menú Inicio y buscar "Administrador de tareas" escribiendo el nombre</label>
+          <label><input type="radio" name="q1" value="b" data-correct="true"> Pulsar Ctrl + Shift + Esc</label>
+          <label><input type="radio" name="q1" value="c" data-correct="false"> Pulsar Alt + F4 en el escritorio</label>
+        </div>
+        <div class="quiz__feedback"></div>
+      </div>
+
+      <div class="quiz__question" data-question="2">
+        <p>2. Al limpiar la caché de una app en Android, ¿qué sucede?</p>
+        <div class="quiz__options">
+          <label><input type="radio" name="q2" value="a" data-correct="false"> Se borran todos tus datos de la app, como conversaciones y configuraciones</label>
+          <label><input type="radio" name="q2" value="b" data-correct="true"> Solo se eliminan archivos temporales; los datos importantes de la app (conversaciones, ajustes, cuentas) no se pierden</label>
+          <label><input type="radio" name="q2" value="c" data-correct="false"> La app se desinstala y debes volver a instalarla</label>
+        </div>
+        <div class="quiz__feedback"></div>
+      </div>
+
+      <div class="quiz__question" data-question="3">
+        <p>3. ¿Cuál es la estrategia de búsqueda más eficaz para encontrar una solución a un problema técnico en internet?</p>
+        <div class="quiz__options">
+          <label><input type="radio" name="q3" value="a" data-correct="false"> Buscar "solución problema informático" en términos muy generales</label>
+          <label><input type="radio" name="q3" value="b" data-correct="true"> Ser específico y literal: escribir el mensaje de error exacto entre comillas, el modelo del dispositivo y la versión del sistema operativo, y filtrar los resultados por fecha reciente</label>
+          <label><input type="radio" name="q3" value="c" data-correct="false"> Preguntar en redes sociales esperando que alguien lo sepa</label>
+        </div>
+        <div class="quiz__feedback"></div>
+      </div>
+
+      <button class="quiz__submit">✅ Comprobar respuestas</button>
+      <div class="quiz__result"></div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <p>Competencias Digitales Básicas &copy; 2026 — Módulo 6 de 6</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
